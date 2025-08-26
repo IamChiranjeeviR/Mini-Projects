@@ -1,0 +1,101 @@
+@media (max-width:850px) {
+    #page-2 .container div p {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width:992px) {
+    #footer .container {
+        flex-direction: column;
+        height: 600px;
+    }
+
+    #footer .container .left {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    #footer .container .left .bottom-box {
+        margin-right: 30px;
+    }
+
+    #footer .container .right {
+        height: 50%;
+    }
+}
+
+@media (max-width:775px) {
+
+    #page-1 .container,
+    #page-2 .container {
+        height: 600px;
+    }
+
+    #page-1 .container div {
+        left: 50%;
+        transform: translatex(-50%);
+        align-items: center;
+    }
+
+    #page-1 .container div h1 {
+        text-align: center;
+    }
+
+    #page-1 .container .main-name {
+        left: 50%;
+        transform: translatex(-50%);
+    }
+
+    #page-1 .container .main-name {
+        text-align: center;
+    }
+
+    #page-2 .container {
+        height: 500px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+    #page-2 .container div {
+        margin-left: 0;
+    }
+
+    #page-3 .container,
+    #page-4 .container {
+        height: auto;
+        padding: 40px 0px;
+    }
+
+    #page-3 .container .cards,
+    #page-4 .container .cards {
+        flex-direction: column;
+    }
+
+    #page-3 .container .cards .card img,
+    #page-4 .container .cards .card img {
+        aspect-ratio: 16/9;
+    }
+
+    #footer .container .left {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #footer .container .left div {
+        margin: 0;
+    }
+
+    #footer .container .left .bottom-box {
+        margin: 0;
+    }
+}
+
+
+@media (max-width:500px) {
+    #page-1 .container {
+        height: 100dvh;
+    }
+}
